@@ -1,0 +1,36 @@
+# Environment secrets (keep the template)
+.env
+.env.*
+!.env.example
+
+# Java / Maven
+backend/target/
+backend/data/
+*.class
+*.jar
+hs_err_pid*
+
+# Node / Vite
+node_modules/
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# Local scratch
+tmp/
+
+# Local editor and operating system files
+.idea/
+.vscode/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Submission documents (kept locally, not in the repo)
+*.docx
+*.pdf
